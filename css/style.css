@@ -1,0 +1,73 @@
+.img-card-fit {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+.img-cont {
+    height: 200px;
+    overflow: hidden;
+    background-color: beige;
+}
+
+.card-content{
+    height: 150px;
+    overflow: auto;
+}
+
+main {
+    min-height: calc(100vh - 100px);
+  }
+
+.checked{
+    color: orange;
+}
+
+.offcanvas-top{
+    height: fit-content;
+}
+
+.tarjeta {
+    padding: 1rem;
+    border: 0.15rem solid rgb(22, 22, 22);
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulos {
+    color: aliceblue;
+    margin: 0;
+}
+
+.tagline {
+    color: darkgrey;
+    margin: 0;
+}
+
+.parrafoEstrella {
+    color: aliceblue;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.2rem;
+}
+
+.offcanvas-top {
+    background-color: #222 !important;
+    color: aliceblue !important;
+    height: fit-content !important;
+}
+
+.info-oculta {
+    display: none;
+}
+
+.info-oculta.visible {
+    display: block;
+}
+
+#lista{
+    gap: 0.3rem;
+}
